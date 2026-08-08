@@ -9,7 +9,7 @@ int main()
 	int n,c,t=0;	
 	while(r=='s')	
 	{
-		cout<<"Qual'e'' la tua destinazione da Vicenza?\n"<<"Venezia\n"<<"Padova\n"<<"Treviso\n";
+		cout<<"Qual'e'' la tua destinazione da Vicenza? Attenzione, scrivere correttamente la città\n"<<"Venezia\n"<<"Padova\n"<<"Treviso\n";
 		cout<<" Verona\n"<<"Belluno\n"<<"Rovigo\n";
 		cin>>dest;
 		while(dest!="Verona"&&dest!="Venezia"&&dest!="Rovigo"&&dest!="Treviso"&&dest!="Belluno"&&dest!="Padova")
