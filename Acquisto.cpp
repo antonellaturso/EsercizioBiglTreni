@@ -60,5 +60,6 @@ int main()
 		}
 	}
 	cout<<"\nIl totale da pagare comprensivo di tutti i biglietti acquistati ammonta a "<<t<<" euro\n";
+	cout<<"\arrivederci e grazie di averci scelto";
 	return 0;
 }
