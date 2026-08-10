@@ -48,6 +48,8 @@ int acquisisci()//procedura di acquisizione dati
 	cout<<"inserisci 2 numeri\n";
 	cin>>n1;
 	cin>>n2;
+	cout<<"numeri inseriti!";
+	system("PAUSE");
 	return 0;
 }
 int sottrai()//procedura di sottrazione dati
