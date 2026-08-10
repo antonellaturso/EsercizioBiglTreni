@@ -16,7 +16,7 @@ int main()
 	cout<<"2. somma\n";
 	cout<<"3. esci dal programma\n";
 	cout<<"********************\n";
-	cout<<"\n ora inserisci la scelta se vuoi sommare o sottrarre o uscire ";
+	cout<<"\n ora inserisci la scelta se vuoi sommare o sottrarre o uscire (scelta solo tra 1, 2, 3)";
 	cin>>r;
 	while (r!=1&&r!=2&&r!=3)
 	{
